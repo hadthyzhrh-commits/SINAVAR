@@ -1,0 +1,10 @@
+{
+  "name": "SINAVAR",
+  "short_name": "SINAVAR",
+  "description": "Knowledge, Health, Growth and Technology",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f4f0e7",
+  "theme_color": "#142b46",
+  "icons": []
+}

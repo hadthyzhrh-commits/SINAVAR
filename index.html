@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#142b46">
+  <meta name="description" content="SINAVAR — Knowledge, Health, Growth and Technology.">
+  <title>SINAVAR | سیناوار</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="SINAVAR home">
+      <span class="brand-mark" aria-hidden="true">✦</span>
+      <span><b>SINAVAR</b><small data-i18n="brandSub">دانش، سلامت، رشد و فناوری</small></span>
+    </a>
+    <nav class="nav" aria-label="Main navigation">
+      <a href="#about" data-i18n="navAbout">درباره ما</a>
+      <a href="#divisions" data-i18n="navDivisions">حوزه‌ها</a>
+      <a href="#vision" data-i18n="navVision">چشم‌انداز</a>
+    </nav>
+    <label class="language-picker">
+      <span class="sr-only" data-i18n="language">زبان</span>
+      <select id="language" aria-label="Choose language">
+        <option value="fa">فارسی</option><option value="en">English</option>
+        <option value="ar">العربية</option><option value="hi">हिन्दी</option>
+        <option value="sq">Shqip</option><option value="zh">中文</option>
+        <option value="ja">日本語</option>
+      </select>
+    </label>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow" data-i18n="eyebrow">ریشه در دانایی؛ نگاه به آینده</p>
+        <h1 data-i18n="heroTitle">دانش کهن، اندیشه نو، آینده‌ای روشن‌تر</h1>
+        <p class="lead" data-i18n="heroText">سیناوار بستری برای پیوند دانش، سلامت، آموزش و فناوری است؛ با الهام از میراث علمی ایران و نگاهی جهانی.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#divisions" data-i18n="explore">بخش‌های سیناوار</a>
+          <a class="button secondary" href="#about" data-i18n="learnMore">بیشتر بدانید</a>
+        </div>
+      </div>
+      <div class="hero-art" aria-label="Persian-inspired geometric emblem">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="star">✦</div><span class="art-caption">WISDOM · GROWTH · TOMORROW</span>
+      </div>
+    </section>
+
+    <section class="intro section" id="about">
+      <p class="eyebrow" data-i18n="aboutEyebrow">درباره سیناوار</p>
+      <h2 data-i18n="aboutTitle">یک ریشه، مسیرهای گوناگون رشد</h2>
+      <p class="section-text" data-i18n="aboutText">سیناوار با الهام از میراث دانش و تمدن ایران شکل می‌گیرد تا راهکارهایی آگاهانه، کاربردی و قابل توسعه برای انسان‌ها و کسب‌وکارها فراهم کند.</p>
+    </section>
+
+    <section class="section divisions" id="divisions">
+      <div class="section-heading">
+        <div><p class="eyebrow" data-i18n="divEyebrow">جهان سیناوار</p><h2 data-i18n="divTitle">چهار مسیر برای ساختن آینده</h2></div>
+      </div>
+      <div class="cards">
+        <article class="card"><span class="card-icon">✚</span><h3>SINAVAR Health</h3><p data-i18n="healthText">سلامت، تندرستی و سبک زندگی آگاهانه</p></article>
+        <article class="card"><span class="card-icon">⌘</span><h3>SINAVAR Academy</h3><p data-i18n="academyText">آموزش، مهارت و گسترش دانش</p></article>
+        <article class="card"><span class="card-icon">◎</span><h3>SINAVAR Network</h3><p data-i18n="networkText">ابزارهای همکاری و رشد کسب‌وکارها</p></article>
+        <article class="card"><span class="card-icon">◇</span><h3>SINAVAR Tech</h3><p data-i18n="techText">فناوری، هوش مصنوعی و راهکارهای دیجیتال</p></article>
+      </div>
+    </section>
+
+    <section class="vision section" id="vision">
+      <p class="eyebrow" data-i18n="visionEyebrow">چشم‌انداز جهانی</p>
+      <h2 data-i18n="visionTitle">برای همه؛ به زبان خودشان</h2>
+      <p data-i18n="visionText">سیناوار از ابتدا برای پشتیبانی چندزبانه و تجربه‌ای ساده روی موبایل، تبلت و رایانه طراحی می‌شود.</p>
+      <div class="language-chips"><span>فارسی</span><span>English</span><span>العربية</span><span>हिन्दी</span><span>Shqip</span><span>中文</span><span>日本語</span></div>
+    </section>
+  </main>
+
+  <footer><span class="footer-brand">SINAVAR</span><span data-i18n="footer">از ریشه‌های دانایی، برای آینده‌ای روشن‌تر</span><small>© <span id="year"></span> SINAVAR</small></footer>
+  <script src="app.js"></script>
+</body>
+</html>
